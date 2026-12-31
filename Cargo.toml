@@ -1,0 +1,10 @@
+[package]
+name = "sz3-pure-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Pure Rust codec for serial SZ3 3.1.7 floating-point arrays"
+repository = "https://github.com/henriksson-lab/sz3-pure-rs"
+license-file = "LICENSE-SZ3"
+
+[dependencies]
+zstd-pure-rs = "0.4.0"
