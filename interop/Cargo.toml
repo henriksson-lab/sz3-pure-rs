@@ -1,0 +1,8 @@
+[package]
+name = "sz3-interop"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+sz3-pure-rs = { path = ".." }
